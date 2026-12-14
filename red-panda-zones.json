@@ -1,5 +1,5 @@
 {
-  "_updated": "2026-11-28",
+  "_updated": "2026-12-14",
   "_label": "Red Panda Academy Stock Club - Monthly Prices",
   "_note": "Edit this file and push to update zone prices in the tracker. Format: [loadTheBoat, swingTrade, quickEntry] \u2014 use null if not provided.",
   "tickers": {
@@ -598,9 +598,9 @@
     "VTI": {
       "name": "Vanguard Total Mkt ETF",
       "prices": [
-        275.0,
-        124.0,
-        104.0
+        391.0,
+        null,
+        null
       ]
     },
     "TQQQ": {
